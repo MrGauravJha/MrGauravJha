@@ -122,10 +122,10 @@ I am a **Software Developer** based in **India**, focused on building fast, reli
 
 ### GitHub Stats
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MrGauravJha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com?user=MrGauravJha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MrGauravJha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=MrGauravJha&theme=tokyonight&hide_border=true&card_width=450&card_height=195" alt="GitHub Streak" />
+</p>
 
 <!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=100&section=footer" width="100%" alt="Footer" />
